@@ -1,0 +1,7 @@
+build/
+.DS_Store
+*.srt
+*.mp3
+*.mp4
+*.wav
+.env
