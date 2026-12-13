@@ -2,6 +2,12 @@
 
 macOS 字幕 App，可用內置 Whisper.cpp 在本機辨識廣東話，或由用戶選擇 Qwen3-ASR 雲端 API。支援繁體、簡體、SRT 專有名詞修正、模型管理、進度及重試。
 
+## 下載 macOS 安裝包
+
+[下載中文字幕生成器 v1.7 安裝包（.pkg）](https://github.com/kelfy/chinese-subtitle-generator/releases/download/v1.7/chinese-subtitle-generator-v1.7.pkg) · [查看版本說明](https://github.com/kelfy/chinese-subtitle-generator/releases/tag/v1.7)
+
+適用於 Apple Silicon Mac、macOS 13 或以上。安裝包尚未使用 Apple Developer ID 簽署或公證，其他 Mac 可能阻擋開啟。此 repository 為私人項目，下載者需要獲得存取權限。
+
 ## 使用及私隱
 
 支援 Apple Silicon、macOS 13 或以上。首次選用未下載的 Whisper 模型時會自動下載並校驗；亦會檢查 Subtitle Edit 的相同模型。Qwen 雲端功能需要自行提供 QwenCloud 按量付費 API Key；Key 保存在 macOS 鑰匙圈。選用雲端時音訊會上載，可能產生費用，詳見 App 內設定。
