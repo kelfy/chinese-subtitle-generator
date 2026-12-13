@@ -20,4 +20,14 @@ macOS 字幕 App，可用內置 Whisper.cpp 在本機辨識廣東話，或由用
 
 ## 版本
 
-版本號以 `Info.plist` 的 `CFBundleShortVersionString` 為準，畫面會自動顯示；每次更新請遞增版本號。現版 v1.6。
+版本號以 `Info.plist` 的 `CFBundleShortVersionString` 為準，畫面會自動顯示；每次更新請遞增版本號。現版 v1.7。
+
+## 建立 macOS 安裝包
+
+```sh
+./Scripts/package.sh
+```
+
+安裝包會建立在 `build/`，安裝至 `/Applications`，並限制 Apple Silicon 及 macOS 13 或以上。預設產生的安裝包未簽署、未經 Apple 公證；在其他 Mac 開啟時可能被 Gatekeeper 阻擋。若有 Developer ID Installer 憑證，可設定 `INSTALLER_SIGNING_IDENTITY` 產生簽署版；正式分享前還需使用 Developer ID Application 為 App 簽署並公證整個安裝包。
+
+安裝時不會下載模型。首次開啟 App 並選用未安裝的模型時，App 才會檢查並下載模型。
